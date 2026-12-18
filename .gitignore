@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build / release artifacts
+dist/
+build/
+*.zip
+
+# Blender / MMD local assets
+*.blend
+*.blend1
+*.pmx
+*.pmd
+*.vmd
+*.vpd
+*.fbx
+*.glb
+*.gltf
+*.obj
+*.mtl
+source/
+work/
+renders/
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
